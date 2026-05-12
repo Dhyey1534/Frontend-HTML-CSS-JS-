@@ -1,0 +1,13 @@
+
+
+div{
+    height: 300px;
+    width: 300px;
+    background: conic-gradient(yellow, red, blue);
+    transition: all 0.3s ease;
+}
+
+div:hover {
+    transform: scale(0.5);
+    transform: rotate(360deg);
+}

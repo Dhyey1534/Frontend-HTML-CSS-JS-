@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event KeyCodes</title>
+    <style>
+      table,
+      th,
+      td {
+        border: 1px solid #e7e7e7;
+        padding: 3px 20px;
+        margin: 3px;
+      }
+      .project {
+        background-color: #1c1c1c;
+        color: #ffffff;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        min-height :100vh;
+      }
+
+      .color {
+        color: aliceblue;
+        display: flex;
+        flex-direction: row;
+      }
+
+      .code{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="/" aria-current="page">Home</a>
+      <a target="_blank" href="https://www.youtube.com/@chaiaurcode"
+        >Youtube channel</a
+      >
+    </nav>
+    <div class="project">
+      <div id="insert">
+        <div class="key">Press the key and watch magic</div>
+      </div>
+      <div class="code">
+          <table id="table">
+            <tr>
+              <th>Key</th>
+              <th>Key Code</th>
+              <th>Code</th>
+            </tr>
+          </table>
+        </div>
+    </div>
+
+    <script src="../KeyBoard/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,219 @@
+
+# 1️⃣ `for...of` Loop
+
+### ✅ Definition
+`for...of` is used to iterate over **iterable values** like arrays, strings, maps, sets, etc.
+
+It gives you **direct element values**, not index.
+
+```js
+let arr = [10, 20, 30];
+
+for (let value of arr) {
+  console.log(value);
+}
+```
+
+---
+
+### 🎯 Use (When to Use)
+- When working with **arrays**
+- When you need **values only**
+- When working with **strings, sets, maps**
+- When using `break` or `continue`
+
+---
+
+### ❌ When NOT to Use
+- When you need **index**
+- When iterating over **object properties**
+
+---
+
+### ⚠️ Negative Points
+- Cannot directly access index (unless manually maintained)
+- Does NOT work directly on plain objects
+
+---
+
+# 2️⃣ `for...in` Loop
+
+### ✅ Definition
+`for...in` is used to iterate over **object keys (property names)**.
+
+```js
+let obj = { name: "Stuart", age: 22 };
+
+for (let key in obj) {
+  console.log(key, obj[key]);
+}
+```
+
+---
+
+### 🎯 Use
+- When working with **objects**
+- When you need **keys**
+
+---
+
+### ❌ When NOT to Use
+- Not recommended for arrays
+- Avoid when array order matters
+
+---
+
+### ⚠️ Negative Points
+- Iterates over inherited properties too
+- Not reliable for array iteration
+- Order is not guaranteed
+
+---
+
+# 3️⃣ `forEach()` Method
+
+### ✅ Definition
+`forEach()` executes a function for each element in an array.
+
+```js
+let arr = [1, 2, 3];
+
+arr.forEach(function(value, index) {
+  console.log(value, index);
+});
+```
+
+---
+
+### 🎯 Use
+- When you just want to **perform an action**
+- When you don’t need to return anything
+- Clean and readable for array operations
+
+---
+
+### ❌ When NOT to Use
+- When you need `break` or `continue`
+- When you need to return a new array
+- With async/await (can cause issues)
+
+---
+
+### ⚠️ Negative Points
+- Cannot stop loop early
+- Returns `undefined`
+- Not good for async control flow
+
+---
+
+# 4️⃣ `map()` Function
+
+### ✅ Definition
+`map()` creates a **new array** by transforming each element.
+
+```js
+let arr = [1, 2, 3];
+
+let newArr = arr.map(value => value * 2);
+console.log(newArr);
+```
+
+---
+
+### 🎯 Use
+- When you want to **transform data**
+- When creating a new array
+- Common in React & functional programming
+
+---
+
+### ❌ When NOT to Use
+- When you don’t need returned array
+- Just performing side effects
+
+---
+
+### ⚠️ Negative Points
+- Always creates a new array (memory usage)
+- Cannot break early
+
+---
+
+# 5️⃣ `filter()` Function
+
+### ✅ Definition
+`filter()` creates a new array with elements that match a condition.
+
+```js
+let arr = [10, 15, 20];
+
+let result = arr.filter(value => value > 12);
+console.log(result);
+```
+
+---
+
+### 🎯 Use
+- When selecting specific elements
+- Removing unwanted values
+- Cleaning data
+
+---
+
+### ❌ When NOT to Use
+- When you only need first match (use `find()`)
+- When modifying original array
+
+---
+
+### ⚠️ Negative Points
+- Always returns new array
+- Iterates through entire array
+
+---
+
+# 6️⃣ `reduce()` Function
+
+### ✅ Definition
+`reduce()` reduces array into a **single value**.
+
+```js
+let arr = [1, 2, 3, 4];
+
+let sum = arr.reduce((acc, curr) => acc + curr, 0);
+console.log(sum);
+```
+
+---
+
+### 🎯 Use
+- Calculating sum
+- Creating objects from array
+- Complex data transformations
+- Counting frequency
+
+---
+
+### ❌ When NOT to Use
+- Simple loops (can reduce readability)
+- When logic becomes too complex
+
+---
+
+### ⚠️ Negative Points
+- Hard to understand for beginners
+- Can reduce readability
+- Debugging is harder
+
+---
+
+# 🔥 Quick Comparison Table
+
+| Method      | Works On | Returns | Break Possible | Best For |
+|-------------|----------|----------|----------------|----------|
+| for...of    | Iterable | Nothing  | ✅ Yes | Values iteration |
+| for...in    | Object   | Nothing  | ✅ Yes | Object keys |
+| forEach()   | Array    | Undefined| ❌ No | Side effects |
+| map()       | Array    | New Array| ❌ No | Transform data |
+| filter()    | Array    | New Array| ❌ No | Select data |
+| reduce()    | Array    | Any type | ❌ No | Single result |

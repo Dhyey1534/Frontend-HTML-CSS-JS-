@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Chai aur code</h1>
+    <button id="stop">Stop</button>
+</body>
+<script>
+    const sayHitesh = function(){
+        console.log("Hitesh");
+    }
+    const changeText = function(){
+        document.querySelector('h1').innerHTML = "best JS series"
+    }
+
+    const changeMe = setTimeout(changeText, 2000)
+
+    document.querySelector('#stop').addEventListener('click', function(){
+        clearTimeout(changeMe)
+        console.log("STOPPED")
+    })
+
+    // setTimeout() : executes a function once after a specified delay (in milliseconds).
+    const timer = setTimeout(() => {
+    console.log("Hello after 3 seconds");
+    }, 3000);
+
+    // clearTimeout() : cancels a timeout that was set using setTimeout()
+    clearTimeout(timer);
+
+    // setInterval() : repeatedly executes a function after a specified time interval.
+    const interval = setInterval(() => {
+            console.log("Running...");
+        }, 1000);
+
+
+    // clearInterval() : stops a function that was set using setInterval().
+    setTimeout(() => {
+        clearInterval(interval);
+    }, 5000);
+
+</script>
+</html>

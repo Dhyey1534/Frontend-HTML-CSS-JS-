@@ -1,0 +1,63 @@
+📌 How JavaScript Executes Code & Call Stack – Notes
+1. 🧠 Execution in JavaScript
+
+    => JavaScript code runs inside an Execution Context — the environment where code is evaluated and executed.
+    => Every JS program has a Global Execution Context (GEC) created first.
+    => This context holds global variables and functions.
+    => Code starts executing from here.
+
+2. 📇 Execution Context Phases
+
+    => JS code execution happens in two major phases:
+
+        1. Creation (Memory) Phase
+            => Variables and function declarations are placed in memory.
+            => Functions are stored entirely; variables are allocated with undefined.
+
+        2. Execution Phase
+            => The code runs line by line.
+            => Values are assigned and functions are called.
+
+3. 📚 Call Stack
+
+    => The Call Stack is a stack data structure used by JavaScript to keep track of function calls.
+    => How it works:
+        => When the JS engine executes code, it pushes the Execution Context onto the call stack.
+        => If a function is called, its execution context is pushed on top of the stack.
+        => When that function finishes, its context is popped from the stack.
+        => Control returns to the previous context on the stack.
+
+        Example:
+
+        function a() {
+        b();
+        }
+        function b() {
+        console.log("Hello");
+        }
+        a();
+
+
+    Call stack behavior:
+        => Global context pushed
+        => a() context pushed
+        => Inside a, b() is called → b() pushed
+        => b() executes → popped
+        => a() completes → popped
+        => Stack back to Global Execution Context
+
+4. 🔁 Single-Threaded Model
+    => JavaScript can only do one thing at a time.
+    => The call stack ensures that functions are executed in the correct order.
+    => Only after the current function finishes does the next one start.
+
+5. ⚠️ Stack Overflow
+    => If there are too many nested calls (like infinite recursion), the call stack runs out of space.
+    => This leads to a Stack Overflow error.
+
+6. 🧩 Summary — Key Concepts
+    ✔ JS code runs inside execution contexts.
+    ✔ The Global Execution Context is created first.
+    ✔ The Call Stack tracks function calls in a Last-In-First-Out way.
+    ✔ Functions get pushed to and popped from the call stack as they are called and completed.
+    ✔ JavaScript is single-threaded — only one function runs at a time.

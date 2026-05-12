@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Semantic Tags Tutorial</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #444;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        main {
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        section {
+            flex: 3;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        article {
+            background-color: #e8f0fe;
+            padding: 15px;
+            margin-top: 20px;
+            border-left: 5px solid blue;
+            border-radius: 5px;
+        }
+
+        aside {
+            flex: 1;
+            background-color: #fff3cd;
+            padding: 20px;
+            border-radius: 10px;
+            height: fit-content;
+        }
+
+        figure {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        figure img {
+            width: 250px;
+            border-radius: 10px;
+        }
+
+        figcaption {
+            margin-top: 10px;
+            font-style: italic;
+        }
+
+        details {
+            background-color: #f1f1f1;
+            padding: 10px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+
+        mark {
+            background-color: yellow;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        address {
+            font-style: normal;
+            color: darkblue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>HTML Semantic Tags</h1>
+        <p>Understanding Modern HTML Structure</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Tutorials</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- SECTION -->
+        <section>
+
+            <h2>What are Semantic Tags?</h2>
+
+            <p>
+                Semantic tags clearly describe the meaning of content in HTML.
+                They improve readability, SEO, and accessibility.
+            </p>
+
+            <!-- ARTICLE -->
+            <article>
+                <h3>&lt;article&gt; Tag</h3>
+
+                <p>
+                    The article tag represents self-contained content such as
+                    blog posts, news articles, or forum posts.
+                </p>
+
+                <p>
+                    Published on:
+                    <time datetime="2026-05-11">11 May 2026</time>
+                </p>
+            </article>
+
+            <!-- FIGURE + FIGCAPTION -->
+            <figure>
+                <img src="Media/Gemini_Generated_Image_i2ilfsi2ilfsi2il.png"
+                    height="200"
+                    alt="Semantic HTML">
+
+                <figcaption>
+                    Example image inside a figure tag.
+                </figcaption>
+            </figure>
+
+            <!-- MARK -->
+            <p>
+                Semantic tags are <mark>very important</mark>
+                for modern web development.
+            </p>
+
+            <!-- DETAILS + SUMMARY -->
+            <details>
+                <summary>Click to Learn More</summary>
+
+                <p>
+                    Semantic HTML helps browsers and developers understand
+                    webpage structure more easily.
+                </p>
+            </details>
+
+            <!-- ADDRESS -->
+            <h3>Contact Information</h3>
+
+            <address>
+                Written by Stuart <br>
+                Email: stuart@example.com <br>
+                Bangalore, India
+            </address>
+
+        </section>
+
+        <!-- ASIDE -->
+        <aside>
+            <h3>Related Topics</h3>
+
+            <ul>
+                <li>HTML Basics</li>
+                <li>CSS Styling</li>
+                <li>JavaScript DOM</li>
+                <li>Responsive Design</li>
+            </ul>
+
+            <p>
+                The aside tag is used for side content like ads,
+                related links, or sidebars.
+            </p>
+        </aside>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © 2026 HTML Semantic Tags Tutorial
+        </p>
+
+        <p>
+            Follow us on social media
+        </p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,33 @@
+html {
+  margin: 0;
+}
+
+span {
+  display: block;
+}
+.canvas {
+  margin: 100px auto 100px;
+  width: 80%;
+  text-align: center;
+}
+
+.button {
+  width: 100px;
+  height: 100px;
+  border: solid black 2px;
+  display: inline-block;
+}
+
+#royal-smoke {
+  background: #6A0DAD;
+}
+
+#dark-elegant {
+  background: #0A1A2F;
+}
+#obsidian-glow{
+  background: #050505;
+}
+#neon-dusk {
+  background: #00D4FF;
+}

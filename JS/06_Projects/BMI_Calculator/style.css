@@ -1,0 +1,57 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+  width: 575px;
+  height: 575px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #D6C1E8;
+  padding-left: 30px;
+}
+#height,
+#weight {
+  width: 150px;
+  height: 25px;
+  margin-top: 30px;
+}
+
+#weight-guide {
+  margin-top: 25px;
+}
+
+#results {
+  font-size: 35px;
+  margin-top: 20px;
+  color: #004E64;
+}
+
+#suggestion {
+  font-size: 15px;
+  margin-top: 20px;
+  color: #004E64;
+}
+
+button {
+  width: 150px;
+  height: 35px;
+  margin-top: 25px;
+  background-color: #fff;
+  padding: 1px 10px;
+  border-radius: 8px;
+  color: #212121;
+  text-decoration: none;
+  border: 2px solid #212121;
+  font-size: 25px;
+}
+
+h1 {
+  padding-left: 15px;
+  padding-top: 25px;
+  
+}

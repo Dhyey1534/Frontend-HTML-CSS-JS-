@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>htnml Events </title>
+</head>
+<body style="background-color: #6A0DAD; color: aliceblue;">
+    <h2>Amazing image</h2>
+    <div >
+        <ul id="images">
+            <li><img width="200px" id="photoshop" src="https://images.pexels.com/photos/3561339/pexels-photo-3561339.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load" alt="photoshop"></li>
+            <li><img width="200px" id="japan" src="https://images.pexels.com/photos/3532553/pexels-photo-3532553.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load" alt="japan"></li>
+            <li><img width="200px" id="river" src="https://images.pexels.com/photos/3532551/pexels-photo-3532551.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load" alt="river"></li>
+            <li><img width="200px" id="owl" src="https://images.pexels.com/photos/3532552/pexels-photo-3532552.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load" alt="owl" ></li>
+            <li><img width="200px" id="prayer" src="https://images.pexels.com/photos/2522671/pexels-photo-2522671.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load" alt="prayer"></li>
+            <li><a style="color: aliceblue;" href="https://google.com" id="google">Google</a></li>
+        </ul>
+   </div>
+
+</body>
+<script>
+    // document.getElementById('owl').onclick = function(){
+    //     alert("owl clicked")
+    // }
+
+     // attachEvent()
+    // jQuery - on
+
+    // Methods of Event e
+    // 1. type : what type of event occurred.
+    // 2. timeStamp : Returns the time (in milliseconds) when the event was created.
+    // 3. preventDefault : Returns true if preventDefault() was called.
+    // 4. target : The actual element that triggered the event.
+    // 5. currentTarget : The element on which the event listener is attached.
+    // 6. toElement : Returns element the mouse moved to. (Deprecated)
+    // 7. srcElement : same as target 
+    // 8. clientX : Mouse position (X) relative to browser window.
+    // 9. clientY : Mouse position (Y) relative to browser window.
+    // 10. screenX : Mouse position relative to user’s screen.
+    // 11. screenY : Mouse position relative to user’s screen.
+    // 12. altKey, shiftKey, ctrlKey : returns true if that key is pressed
+    // 13. keyCode : Old way to detect key pressed. ( new way e.key())
+
+    // preventDefault() is an event method used to stop the browser’s default behavior for an event.
+
+
+    document.getElementById('#images').addEventListener('click', ()=>{
+        console.log("Click on the element of UL")
+    }, false)
+
+    document.getElementById('#owl').addEventListener('click', ()=>{
+        console.log("Click on the OWL")
+    }, false /*Event Propogation*/)
+
+    // Event Propogation : The process by which an event travels through the DOM tree when it occurs.
+    // 1. Capturing Phase (Trickling Phase) : The phase where the event travels from the root (document) down to the target element.
+    // 2. Target Phase : The phase where the event reaches the actual element that triggered the event.
+    // 3. Bubbling Phase : The phase where the event travels from the target element back up to the root.
+    // (Default behavior in JavaScript.)
+
+     document.querySelector('#images').addEventListener('click', function(e){
+        console.log(e.target.tagName);
+        if (e.target.tagName === 'IMG') {
+            console.log(e.target.id);
+            let removeIt = e.target.parentNode
+            removeIt.remove()
+        }
+    })
+</script>
+</html>
