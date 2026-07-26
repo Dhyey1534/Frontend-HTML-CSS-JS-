@@ -1,0 +1,22 @@
+body{
+    height: 100vh;
+    width: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div {
+    height: 500px;
+    width: 500px;
+    /* background-color: black; */
+    /* background-image: url("Media/Gemini_Generated_Image_i2ilfsi2ilfsi2il.png"); */
+    /* background-size:cover; cover contain px */
+    /* background-position: center center; */
+    /* background-repeat: no-repeat; */
+    /* background-attachment: fixed; */
+    background: linear-gradient(to right,  #1565C0, #6A1B9A);
+    /* background: linear-gradient(135deg,  #1565C0, #6A1B9A); */
+     /* background:  radial-gradient(circle,  #1565C0, #6A1B9A); */
+    /* background: linear-gradient(to right, red, orange, yellow, green, blue, violet); */
+}
